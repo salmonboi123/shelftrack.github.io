@@ -1,2 +1,2 @@
 # shelftrack.github.io
-Website for SheldfTrack FrontEnd
+Website for ShelfTrack FrontEnd
