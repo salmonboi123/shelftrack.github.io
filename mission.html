@@ -4,31 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ShelfTrack | Mission</title>
-    <style>
-        /* Shared Styles */
-        :root {
-            --primary: #2ea44f;
-            --primary-hover: #2c974b;
-            --bg-color: #0d1117;
-            --text-main: #c9d1d9;
-            --text-muted: #8b949e;
-            --border-color: #30363d;
-        }
-        body { margin: 0; font-family: -apple-system, sans-serif; background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; }
-        header { text-align: center; padding: 80px 20px 40px; border-bottom: 1px solid var(--border-color); background-color: #010409; }
-        h1 { font-size: 3.5rem; margin: 0 0 10px; color: #ffffff; letter-spacing: -1px; }
-        .subtitle { font-size: 1.5rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 30px; }
-        nav { margin-top: 30px; }
-        nav a { color: var(--text-main); text-decoration: none; margin: 0 15px; font-size: 1.1rem; font-weight: 600; transition: color 0.2s; }
-        nav a:hover, nav a.active { color: var(--primary); }
-        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; min-height: 50vh; }
-        .section { padding: 80px 0 100px; }
-        .section-title { text-align: center; color: #ffffff; font-size: 2.2rem; margin-top: 0; margin-bottom: 50px; }
-        footer { text-align: center; padding: 40px 20px; color: var(--text-muted); border-top: 1px solid var(--border-color); background-color: #010409; }
-        
-        /* Mission Specific Styles */
-        .mission-content { text-align: center; max-width: 800px; margin: 0 auto; font-size: 1.3rem; color: #ffffff; padding: 40px; background-color: #161b22; border: 1px solid var(--border-color); border-radius: 8px; }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -38,16 +14,97 @@
         <nav>
             <a href="index.html">Team</a>
             <a href="mission.html" class="active">Mission</a>
+            <a href="product.html">Product</a>
         </nav>
     </header>
 
     <div class="container">
+
+        <!-- MISSION -->
         <section class="section">
             <h2 class="section-title">Our Mission</h2>
-            <div class="mission-content">
-                <p>ShelfTrack is a computer vision & cloud database solution for managing food in kitchens, food banks, and more.</p>
+            <div class="highlight">
+                <p>To make food management simple and effective — so you know what's in your pantry, how much you have, and when it expires, and you get a heads-up before anything goes to waste.</p>
             </div>
         </section>
+
+        <!-- PROBLEM -->
+        <section class="section">
+            <h2 class="section-title">Why It Matters</h2>
+            <p class="section-lead">Forgotten food costs American households real money — and expired food can make people sick.</p>
+            <div class="stat-grid">
+                <div class="stat"><span class="number">30–40%</span><span class="label">of the U.S. food supply is wasted</span></div>
+                <div class="stat"><span class="number">20%</span><span class="label">of household food waste comes from confusion over date labels</span></div>
+                <div class="stat"><span class="number">$2,913</span><span class="label">lost to food waste each year by a family of four — about $56 a week</span></div>
+                <div class="stat"><span class="number">1 in 6</span><span class="label">Americans get sick from foodborne illness each year</span></div>
+            </div>
+            <p class="source-note">Sources: U.S. Food and Drug Administration; U.S. Environmental Protection Agency; Centers for Disease Control and Prevention.</p>
+        </section>
+
+        <!-- VALUE -->
+        <section class="section">
+            <h2 class="section-title">Why ShelfTrack</h2>
+            <p class="section-lead">Pantry apps get forgotten on your phone, typing in every item is tedious, and smart fridges are expensive. ShelfTrack is different.</p>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Lives by your pantry</h3>
+                    <p>A dedicated device that sits right where your food goes, so tracking becomes part of your routine instead of another app you forget to open.</p>
+                </div>
+                <div class="card">
+                    <h3>Scan, don't type</h3>
+                    <p>Scan an item's barcode and expiration date in seconds. No manual lists or spreadsheets to keep up.</p>
+                </div>
+                <div class="card">
+                    <h3>Alerts before it's too late</h3>
+                    <p>ShelfTrack checks your pantry every day and lets you know when food is about to expire, so you can use it first.</p>
+                </div>
+                <div class="card">
+                    <h3>Save money</h3>
+                    <p>Use what you have before it spoils, and see what's already on your shelves so you stop buying duplicates.</p>
+                </div>
+                <div class="card">
+                    <h3>No subscription</h3>
+                    <p>Buy it once and keep it. No account, no monthly fee, and no item limits.</p>
+                </div>
+                <div class="card">
+                    <h3>Works with any phone — or none</h3>
+                    <p>ShelfTrack doesn't depend on your phone or its operating system. Everything you need is on the device.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHO IT'S FOR -->
+        <section class="section">
+            <h2 class="section-title">Who It's For</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Households and families</h3>
+                    <ul>
+                        <li>Busy and budget-conscious families</li>
+                        <li>Students on a grocery budget</li>
+                        <li>Anyone who buys in bulk or on sale</li>
+                        <li>Households working to cut down on waste</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Organizations with food on hand</h3>
+                    <ul>
+                        <li>Restaurants and small food businesses</li>
+                        <li>Food banks and shelters</li>
+                        <li>Schools</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SAFETY -->
+        <section class="section">
+            <h2 class="section-title">Built With Food Safety in Mind</h2>
+            <div class="highlight">
+                <p>You'll rely on ShelfTrack to know when food is safe to eat, so accuracy is our top priority. ShelfTrack is being designed with guidance from the FDA Food Code, ISO 22000, and the Codex Alimentarius.</p>
+            </div>
+        </section>
+
     </div>
 
     <footer>

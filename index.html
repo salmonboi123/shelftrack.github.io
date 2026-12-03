@@ -4,166 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ShelfTrack | Team</title>
-    <style>
-        :root {
-            --primary: #2ea44f;
-            --primary-hover: #2c974b;
-            --bg-color: #0d1117;
-            --text-main: #c9d1d9;
-            --text-muted: #8b949e;
-            --card-bg: #161b22;
-            --border-color: #30363d;
-        }
-
-        body {
-            margin: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.6;
-        }
-
-        header {
-            text-align: center;
-            padding: 80px 20px 40px;
-            border-bottom: 1px solid var(--border-color);
-            background-color: #010409;
-        }
-
-        h1 {
-            font-size: 3.5rem;
-            margin: 0 0 10px;
-            color: #ffffff;
-            letter-spacing: -1px;
-        }
-
-        .subtitle {
-            font-size: 1.5rem;
-            color: var(--text-muted);
-            max-width: 600px;
-            margin: 0 auto 30px;
-        }
-
-        nav {
-            margin-top: 30px;
-        }
-
-        nav a {
-            color: var(--text-main);
-            text-decoration: none;
-            margin: 0 15px;
-            font-size: 1.1rem;
-            font-weight: 600;
-            transition: color 0.2s;
-        }
-
-        nav a:hover, nav a.active {
-            color: var(--primary);
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        .section {
-            padding: 80px 0 100px;
-        }
-
-        .section-title {
-            text-align: center;
-            color: #ffffff;
-            font-size: 2.2rem;
-            margin-top: 0;
-            margin-bottom: 50px;
-        }
-
-        /* Team Grid Layout */
-        .team-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .team-card {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 30px;
-            text-align: center;
-        }
-
-        .avatar-placeholder {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            background-color: #30363d;
-            margin: 0 auto 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-muted);
-            overflow: hidden;
-            border: 2px dashed var(--border-color);
-        }
-
-        .avatar-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .team-card h3 {
-            color: #ffffff;
-            margin: 0 0 5px;
-            font-size: 1.4rem;
-        }
-
-        .team-card .role {
-            color: var(--primary);
-            font-size: 0.75rem; /* Reduced text size for majors */
-            font-weight: 600;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            line-height: 1.4;
-        }
-
-        .team-card p {
-            font-size: 0.95rem;
-            margin-bottom: 0;
-        }
-
-        /* Honor Pledge & Advisor */
-        .acknowledgments {
-            text-align: center;
-            padding: 40px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            margin-top: 60px;
-        }
-
-        .acknowledgments h4 {
-            color: #ffffff;
-            margin-top: 0;
-        }
-
-        .pledge {
-            font-style: italic;
-            color: var(--text-muted);
-            margin-top: 20px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 40px 20px;
-            color: var(--text-muted);
-            border-top: 1px solid var(--border-color);
-            background-color: #010409;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -173,16 +14,18 @@
         <nav>
             <a href="index.html" class="active">Team</a>
             <a href="mission.html">Mission</a>
+            <a href="product.html">Product</a>
         </nav>
     </header>
 
     <div class="container">
-        
+
         <!-- TEAM SECTION -->
         <section class="section">
             <h2 class="section-title">Meet the Team</h2>
+            <p class="section-lead">We're six engineers from Stevens Institute of Technology building a simple device that keeps track of your pantry and lets you know before food goes bad.</p>
             <div class="team-grid">
-                
+
                 <!-- Member 1 -->
                 <div class="team-card">
                     <div class="avatar-placeholder">
@@ -192,7 +35,7 @@
                     </div>
                     <h3>Alex Nemirovsky</h3>
                     <div class="role">Software Engineering</div>
-                    <p>Brief write-up about project contributions and technical focus.</p>
+                    <p>Plans the hardware layout so every component fits in a slim, compact case, and leads research into protecting ShelfTrack's original design.</p>
                 </div>
 
                 <!-- Member 2 -->
@@ -200,7 +43,7 @@
                     <div class="avatar-placeholder">Photo</div>
                     <h3>Sofia Stoeckel</h3>
                     <div class="role">Software Engineering</div>
-                    <p>Brief write-up about project contributions and technical focus.</p>
+                    <p>Chose the touchscreen, camera, and barcode scanner at the heart of ShelfTrack, and designed the software that ties them together.</p>
                 </div>
 
                 <!-- Member 3 -->
@@ -208,7 +51,7 @@
                     <div class="avatar-placeholder">Photo</div>
                     <h3>Maxwell Friedman</h3>
                     <div class="role">Software Engineering</div>
-                    <p>Brief write-up about project contributions and technical focus.</p>
+                    <p>Designs ShelfTrack's 3D model and interface layout, and champions a device you buy once — no subscription required.</p>
                 </div>
 
                 <!-- Member 4 -->
@@ -216,23 +59,23 @@
                     <div class="avatar-placeholder">Photo</div>
                     <h3>Kayla Celano</h3>
                     <div class="role">Computer Engineering with Electronics and Embedded Systems Concentration</div>
-                    <p>Brief write-up about project contributions and technical focus.</p>
+                    <p>Talks with future users to make sure ShelfTrack is portable, easy to correct, and ready for kitchen spills, and leads prototyping of the case.</p>
                 </div>
 
                 <!-- Member 5 -->
                 <div class="team-card">
                     <div class="avatar-placeholder">Photo</div>
                     <h3>Miguel Hernandez</h3>
-                    <div class="role">Computer Engineering with AI Engineering & Electronics and Embedded Systems Concentration</div>
-                    <p>Brief write-up about project contributions and technical focus.</p>
+                    <div class="role">Computer Engineering with AI Engineering &amp; Electronics and Embedded Systems Concentration</div>
+                    <p>Designed the battery backup that keeps ShelfTrack — and your pantry list — running through power outages.</p>
                 </div>
 
                 <!-- Member 6 -->
                 <div class="team-card">
                     <div class="avatar-placeholder">Photo</div>
                     <h3>Riley Parker</h3>
-                    <div class="role">Computer Engineering with AI Engineering & Network Security Concentration</div>
-                    <p>Brief write-up about project contributions and technical focus.</p>
+                    <div class="role">Computer Engineering with AI Engineering &amp; Network Security Concentration</div>
+                    <p>Turns user feedback and food safety research into ShelfTrack's requirements, and leads hardware testing for wiring, power, heat, and fit.</p>
                 </div>
 
             </div>
@@ -240,7 +83,7 @@
             <!-- Acknowledgments -->
             <div class="acknowledgments">
                 <h4>Advisor</h4>
-                <p>Bernard Yett</p>
+                <p>Professor Bernard Yett</p>
             </div>
 
         </section>
