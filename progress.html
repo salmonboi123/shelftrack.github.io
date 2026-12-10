@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShelfTrack | Progress</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>ShelfTrack</h1>
+        <p class="subtitle">Smart Pantry Inventory System</p>
+        <nav>
+            <a href="index.html">Team</a>
+            <a href="mission.html">Mission</a>
+            <a href="product.html">Product</a>
+            <a href="progress.html" class="active">Progress</a>
+            <a href="presentation.html">Presentation</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <!-- PROGRESS (loaded live from the team's published Gantt chart) -->
+        <section class="section">
+            <h2 class="section-title">Project Progress</h2>
+            <p class="section-lead">Our schedule from the first idea to the Stevens Innovation Expo. This page reads our team Gantt chart every time it loads, so it is always up to date.</p>
+            <div id="progress-root">
+                <p class="source-note">Loading the latest schedule…</p>
+            </div>
+            <p class="source-note">Source: <a id="sheet-link" href="#" target="_blank" rel="noopener">ShelfTrack Gantt chart</a>. Status is based on today's date and each milestone's scheduled weeks.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Built for Stevens Institute of Technology Senior Design.</p>
+    </footer>
+
+    <script src="progress.js"></script>
+</body>
+</html>
