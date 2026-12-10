@@ -243,6 +243,8 @@ figcaption {
     color: var(--text-muted);
 }
 figcaption strong { color: #ffffff; }
+.render-gallery { max-width: 800px; margin: 0 auto; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.gallery-stack { grid-template-columns: 1fr; max-width: 900px; margin: 0 auto; }
 
 /* Timeline */
 .timeline { position: relative; max-width: 800px; margin: 0 auto; padding-left: 30px; }
