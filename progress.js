@@ -158,7 +158,7 @@
         stats.append(
             stat(pct + '%', `of milestones complete (${done} of ${tasks.length})`),
             stat(active.length ? String(active.length) : '—',
-                active.length ? 'in progress: ' + active.map(t => t.name).join(', ') : 'nothing in progress this week'),
+                active.length === 1 ? 'in progress: ' + active[0].name : active.length ? 'milestones in progress this week' : 'nothing in progress this week'),
             stat(next ? fmt(next.start) : '—', next ? 'next up: ' + next.name : 'all milestones scheduled have started'),
         );
         if (finale && finale.start > today) {
